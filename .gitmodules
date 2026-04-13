@@ -1,0 +1,3 @@
+[submodule "mathcat-cli/vendor/MathCAT"]
+	path = mathcat-cli/vendor/MathCAT
+	url = https://github.com/daisy/MathCAT.git

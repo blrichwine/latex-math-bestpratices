@@ -1,0 +1,17 @@
+# ── Rust (mathcat-cli) ───────────────────────────────────────
+mathcat-cli/target/
+
+# ── Node.js / TypeScript (speech-tool) ───────────────────────
+speech-tool/node_modules/
+speech-tool/dist/
+
+# ── Obsidian (wiki) ──────────────────────────────────────────
+wiki/.obsidian/workspace.json
+wiki/.obsidian/workspace-mobile.json
+
+# ── OS / editor ──────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

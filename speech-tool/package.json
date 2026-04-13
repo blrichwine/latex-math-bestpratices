@@ -1,0 +1,23 @@
+{
+  "name": "speech-tool",
+  "version": "0.1.0",
+  "description": "CLI: LaTeX → MathML + speech via MathJax SRE and MathCAT",
+  "type": "module",
+  "bin": {
+    "speech-tool": "./src/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "node --loader ts-node/esm src/index.ts"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "mathjax-full": "4.0.0-beta.7",
+    "speech-rule-engine": "^4.1.0-beta.11"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "ts-node": "^10",
+    "typescript": "^5"
+  }
+}

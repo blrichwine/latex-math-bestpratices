@@ -1,0 +1,13 @@
+[package]
+name = "mathcat-cli"
+version = "0.1.0"
+edition = "2021"
+description = "CLI wrapper for MathCAT: reads MathML from stdin, outputs speech as JSON"
+
+[[bin]]
+name = "mathcat-cli"
+path = "src/main.rs"
+
+[dependencies]
+mathcat = "0.7"
+serde_json = "1"
